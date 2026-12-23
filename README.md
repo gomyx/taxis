@@ -1,8 +1,8 @@
 # taxis
 
-taxis is a TypeScript utility that inspects YAML documents for bool yes issues and returns a precise exit code.
+The taxis CLI is a TS linter that flags YML truthy-value pitfalls and signals pass or failure through the process status.
 
-taxis - bool yes for YAML documents, in TypeScript
+taxis: a YML truthy-value checker (TS)
 
 
 ## Documentation
